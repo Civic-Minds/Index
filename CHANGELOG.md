@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Security
+- **Map key**: The site now uses its own Mapbox key that only works on the Index site, so a copied key can't be reused elsewhere.
+
 ### Changed
 - **News-driven coverage**: Added six newly confirmed North American passenger-transit projects found in the current news sweep.
 - **Phoenix coverage**: Added the federally funded Rio East–Dobson Streetcar Extension as an active planning project.
